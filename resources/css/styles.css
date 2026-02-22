@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #6b8fb3;
+    color: #333;
+    line-height: 1.6;
+}
+
+nav {
+    background: #1e293b;
+    padding: 15px 40px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+main {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.1rem;
+}
+.card-anime {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-anime:hover {
+    transform: translateY(-6px);
+    transition: 0.3s ease;
+}
